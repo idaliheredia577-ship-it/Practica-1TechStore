@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+</head>
+<body>
+    <header>
+
+    <h1>Contáctanos</h1>
+
+</header>
+
+<form>
+
+    <label for="nombre">Nombre:</label>
+    <input type="text"
+           id="nombre"
+           placeholder="Escribe tu nombre"
+           required
+           autocomplete="on">
+
+    <br><br>
+
+    <label for="correo">Correo:</label>
+    <input type="email"
+           id="correo"
+           placeholder="ejemplo@gmail.com"
+           required>
+
+    <br><br>
+
+    <label for="clave">Contraseña:</label>
+    <input type="password"
+           id="clave">
+
+    <br><br>
+
+    <label for="telefono">Teléfono:</label>
+    <input type="tel"
+           id="telefono">
+
+    <br><br>
+
+    <label for="edad">Edad:</label>
+    <input type="number"
+           id="edad"
+           min="18"
+           max="100">
+
+    <br><br>
+
+    <label for="fecha">Fecha:</label>
+    <input type="date"
+           id="fecha">
+
+    <br><br>
+
+    <label for="cita">Fecha y hora:</label>
+    <input type="datetime-local"
+           id="cita">
+
+<br><br>
+
+<label for="color">Color favorito:</label>
+<input type="color" id="color">
+
+<br><br>
+
+<label for="satisfaccion">Nivel de satisfacción:</label>
+<input type="range"
+       id="satisfaccion"
+       min="1"
+       max="10"
+       step="1">
+
+<br><br>
+
+<label for="archivo">Subir archivo:</label>
+<input type="file"
+       id="archivo"
+       multiple>
+
+<br><br>
+
+<label for="sitio">Sitio web:</label>
+<input type="url"
+       id="sitio"
+       placeholder="https://">
+
+<br><br>
+
+<label>Productos favoritos:</label>
+
+<input type="checkbox" id="laptops">
+<label for="laptops">Laptops</label>
+
+<input type="checkbox" id="smartphones">
+<label for="smartphones">Smartphones</label>
+
+<br><br>
+
+<label>Método de contacto:</label>
+
+<input type="radio" id="correoContacto" name="contacto">
+<label for="correoContacto">Correo</label>
+
+<input type="radio" id="telefonoContacto" name="contacto">
+<label for="telefonoContacto">Teléfono</label>
+
+<br><br>
+
+<input type="hidden" value="usuarioTechStore">
+
+<label for="mensaje">Mensaje:</label>
+<textarea id="mensaje"
+          placeholder="Escribe tu mensaje aquí"></textarea>
+
+<br><br>
+
+<select>
+
+   <optgroup label="Atención al Cliente">
+
+        <option>Consulta</option>
+        <option>Soporte técnico</option>
+
+    </optgroup>
+
+    <optgroup label="Opiniones">
+
+        <option>Sugerencia</option>
+
+
+    </optgroup>
+</select>
+
+<br><br>
+
+<label>Resultado:</label>
+
+<output>
+    Formulario listo para enviar
+</output>
+
+<br><br>
+
+<input type="submit" value="Enviar">
+
+<input type="reset" value="Limpiar">
+
+<br><br>
+
+<label for="codigo">Código de cliente:</label>
+<input type="text"
+       id="codigo"
+       value="CLI-001"
+       readonly>
+
+<br><br>
+
+<label for="pais">País:</label>
+<input type="text"
+       id="pais"
+       value="República Dominicana"
+       disabled>
+
+<br><br>
+
+<label for="usuario">Nombre de usuario:</label>
+<input type="text"
+       id="usuario"
+       pattern="[A-Za-z0-9]{5,10}"
+       placeholder="Solo letras y números">
+
+</form>
+
+<footer>
+
+    <address>
+        TechStore Online<br>
+        Santo Domingo, República Dominicana<br>
+        Correo: techstore@gmail.com
+    </address>
+
+    <small>
+        © 2026 TechStore Online. Todos los derechos reservados.
+    </small>
+
+</footer>
+
+</body>
+</html>
